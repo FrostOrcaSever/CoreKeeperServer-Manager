@@ -1,11 +1,11 @@
 # CoreKeeperServer-Manager
 
 <div align="center">
- <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-0369a1?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <a href="https://github.com/varnishscreenretort5/DSDD/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-0369a1?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
  <br>
- <a href="#-workflows--usage"><img src="https://img.shields.io/badge/ARCHIVE-READY-2563eb?style=for-the-badge&logo=docker&logoColor=white&labelColor=161b22" alt="ARCHIVE"></a> <a href="#-overview"><img src="https://img.shields.io/badge/EDITION-STANDARD-65a30d?style=for-the-badge&logo=rocket&logoColor=white&labelColor=161b22" alt="EDITION"></a>
+ <a href="#-workflows--usage"><img src="https://img.shields.io/badge/DOWNLOAD-2563eb?style=for-the-badge&logo=docker&logoColor=white&labelColor=161b22" alt="ARCHIVE"></a> <a href="#-overview"><img src="https://img.shields.io/badge/DOWNLOAD-65a30d?style=for-the-badge&logo=rocket&logoColor=white&labelColor=161b22" alt="EDITION"></a>
  <br>
- <a href="#-configuration-system"><img src="https://img.shields.io/badge/DEFAULTS-INCLUDED-0284c7?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=161b22" alt="DEFAULTS"></a> <a href="#-architecture--modules"><img src="https://img.shields.io/badge/RUNTIME-SPECS-1d4ed8?style=for-the-badge&logo=code&logoColor=white&labelColor=161b22" alt="RUNTIME"></a>
+ <a href="#-configuration-system"><img src="https://img.shields.io/badge/DOWNLOAD-0284c7?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=161b22" alt="DEFAULTS"></a> <a href="#-architecture--modules"><img src="https://img.shields.io/badge/DOWNLOAD-1d4ed8?style=for-the-badge&logo=code&logoColor=white&labelColor=161b22" alt="RUNTIME"></a>
 </div>
 
 CoreKeeperServer-Manager is a comprehensive, production‑ready solution designed to simplify the deployment, monitoring, and maintenance of CoreKeeper game servers. Whether you are running a single private instance or managing a fleet of servers for a community or commercial operation, this project provides a unified interface for configuration, automation, and real‑time diagnostics.
